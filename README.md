@@ -23,7 +23,7 @@ one project, with a database and a preview address you can share.
 
 ### 2. Connect your AI (once)
 
-LazyFrog's address for every AI app is:
+LazyFrog's address, for every AI app but ChatGPT (which installs the LazyFrog plugin instead), is:
 
 ```
 https://mcp.lazyfrog.dev/mcp
@@ -32,9 +32,9 @@ https://mcp.lazyfrog.dev/mcp
 | Your AI | How to connect |
 |---|---|
 | **Claude** (web and phone) | On claude.ai, open **Customize › Connectors**, select **+ Add**, choose **Add custom connector**, name it **LazyFrog** and paste the address. [Step by step](https://lazyfrog.dev/connect/claude) |
-| **Claude Desktop** | **Settings › Connectors › Add custom connector**, name it **LazyFrog** and paste the address. [Step by step](https://lazyfrog.dev/connect/claude-desktop) |
+| **Claude Desktop** | **Customize › Connectors**, select **+ Add**, choose **Add custom connector**, name it **LazyFrog** and paste the address. [Step by step](https://lazyfrog.dev/connect/claude-desktop) |
 | **Claude Code** | `claude mcp add --transport http lazyfrog https://mcp.lazyfrog.dev/mcp`, then type `/mcp`, choose **lazyfrog** and **Authenticate**. [Step by step](https://lazyfrog.dev/connect/claude-code) |
-| **ChatGPT** | On a computer, open chatgpt.com › **Plugins** › **+** › **Add custom MCP server**, name it **LazyFrog**, paste the address as the **Server URL** and choose **OAuth**. [Step by step](https://lazyfrog.dev/connect/chatgpt) |
+| **ChatGPT** | No address needed: open **Plugins** in ChatGPT, search for **LazyFrog** and select **Install plugin**. [Step by step](https://lazyfrog.dev/connect/chatgpt), including adding it by address as a custom MCP server instead |
 | **Codex** | `codex mcp add lazyfrog --url https://mcp.lazyfrog.dev/mcp`, then `codex mcp login lazyfrog`. [Step by step](https://lazyfrog.dev/connect/codex) |
 
 ### 3. Sign in

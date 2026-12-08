@@ -29,6 +29,9 @@ This project runs on LazyFrog. Read this before changing anything.
 
 - Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4. Pages in `app/`, shared code in
   `lib/`. Server components can query the database directly through `lib/db.ts` (`pg` pool).
+  A page that shows data that changes (bookings, orders, messages, stock) calls
+  `await connection()` (from `next/server`) before its first query: without it `next build`
+  prerenders the page with the rows from build time, or fails while a table doesn't exist yet.
 - `pnpm add <package>` to add dependencies (commit `pnpm-lock.yaml`). Type-check on Hobby and up
   with `node --run typecheck` in the preview: the same script as `pnpm typecheck`, run by Node
   itself, so pnpm doesn't stay beside it (about 50 MB, which a type check beside `next dev` in

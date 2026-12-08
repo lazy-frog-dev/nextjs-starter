@@ -14,6 +14,18 @@ const config: NextConfig = {
     // again after a restart.
     turbopackFileSystemCacheForDev: false,
   },
+  async headers() {
+    return [
+      {
+        // The look's fonts (look apply writes them to public/design/fonts/). Next sends public/
+        // files with max-age=0, so every visit asked for them again and they often arrived after
+        // the first paint. Their names end in a hash of their content (a changed font has a new
+        // name), so browsers may keep them for a year.
+        source: "/design/fonts/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+    ];
+  },
 };
 
 export default config;
